@@ -1,0 +1,7 @@
+{
+  "name": "VocalNote AI",
+  "description": "Ứng dụng ghi chú thông minh cho phép bạn tạo, sửa và quản lý ghi chú bằng giọng nói tự nhiên, sử dụng công nghệ Gemini 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
